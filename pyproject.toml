@@ -11,3 +11,13 @@ version = "1.0"
 description = "A utility library for Raspberry Pi projects, providing GPIO control, program flow management, and network communication."
 dependencies = ['rpi-lgpio>=0.6']
 authors = [{ name = "StaffiSoft", email = "nagy.gabor70@gmail.com" }]
+license = "MIT"
+readme = "README.md"
+classifiers = [
+    'Programming Language :: Python :: 3',
+    'Operating System :: POSIX :: Linux',
+    'Development Status :: 3 - Alpha', # Or Beta, Production/Stable
+    'Intended Audience :: Developers',
+    'Topic :: Software Development :: Embedded Systems',
+    'Topic :: Home Automation',
+]
