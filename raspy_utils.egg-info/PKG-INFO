@@ -3,7 +3,6 @@ Name: raspy-utils
 Version: 1.0
 Summary: A utility library for Raspberry Pi projects, providing GPIO control, program flow management, and network communication.
 Author-email: StaffiSoft <nagy.gabor70@gmail.com>
-License-Expression: MIT
 Classifier: Programming Language :: Python :: 3
 Classifier: Operating System :: POSIX :: Linux
 Classifier: Development Status :: 3 - Alpha
