@@ -7,8 +7,6 @@ path = path.replace("controllers", "resources/pin_map.txt")
 print(path)
 
 
-# TODO: install resources directory
-
 class Board:
     pin_mapping = {3: 2, 5: 3, 7: 4, 8: 14, 10: 15, 11: 17, 12: 18, 13: 27, 15: 22, 16: 23,
                    18: 24, 19: 10, 21: 9, 22: 25, 23: 11, 24: 8, 26: 7, 27: 0, 28: 1, 29: 5, 31: 6,
