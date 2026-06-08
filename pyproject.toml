@@ -8,6 +8,6 @@ package-data = { "resources" = ["pin_map.txt"] }
 [project]
 name = "raspy-utils"
 version = "1.0"
-description = "Simple utils to write clean code for the raspberry GPIOs"
+description = "A utility library for Raspberry Pi projects, providing GPIO control, program flow management, and network communication."
 dependencies = ['rpi-lgpio>=0.6']
 authors = [{ name = "StaffiSoft", email = "nagy.gabor70@gmail.com" }]
