@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: raspy-utils
+Version: 1.0
+Summary: Simple utils to write clean code for the raspberry GPIOs
+Author-email: StaffiSoft <nagy.gabor70@gmail.com>
+Requires-Dist: rpi-lgpio>=0.6
